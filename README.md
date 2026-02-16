@@ -122,3 +122,6 @@ If the UI loads but “Connect” fails, it’s usually Studio->Gateway:
 ## Architecture
 
 See `ARCHITECTURE.md` for details on modules and data flow.
+
+---
+_Test commit from Zoidberg automation (GitHub auth verification)._
